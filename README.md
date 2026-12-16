@@ -13,4 +13,6 @@ mata kuliah Pemrograman Komputer.
 - Week 03 - Conditional Statements
 - Week 04 - Loops
 - Week 05 - Analisis Data Sensor
+- Week 06 - Struktur Data dan NumPy
 - Week 13 - Penyelesaian dan Validasi Solusi Numerik
+- Week 14 - Persamaan dan Matriks

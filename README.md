@@ -12,4 +12,5 @@ mata kuliah Pemrograman Komputer.
 - Week 02 - Variables, Data Types, and Operators
 - Week 03 - Conditional Statements
 - Week 04 - Loops
+- Week 05 - Analisis Data Sensor
 - Week 13 - Penyelesaian dan Validasi Solusi Numerik
